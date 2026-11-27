@@ -11,3 +11,6 @@ __pycache__/
 # Banco vetorial e bancos locais criados nas aulas
 chroma_db/
 *.db
+
+# Log gerado pelo instalar_e_testar.bat
+instalacao_log.txt
